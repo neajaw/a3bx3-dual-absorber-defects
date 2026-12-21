@@ -1,0 +1,10 @@
+layer,role,d_nm,Eg_eV,chi_eV,eps_r,Nc_cm3,Nv_cm3,mu_n_cm2Vs,mu_p_cm2Vs,ND_cm3,NA_cm3,Nt_cm3,Krad_cm3_s_at_default_d,source
+Ca3AsI3,absorber,400,1.577,3.89,5.65,8.23e+18,1.6e+19,50,25,0,1e+17,1e+15,6.96e-13,Next Mater. 2026 (10.1016/j.nxmate.2026.102676) all values; Energy Adv. 2025 d5ya00137d all but Nc
+Sr3SbI3,absorber,800,1.31,4.0,5.4,1.2e+19,2.4e+19,100,50,0,1e+17,1e+15,1.57e-13,RSC Adv. 2023 d3ra06137j; RSC Adv. 2024 d4ra05079g (mu_n 50 there)
+WS2,ETL,50,1.8,3.95,13.6,1e+18,2.4e+19,100,100,1e+18,0,1e+15,0.00e+00,arXiv 2211.02968; PMC11755110; arXiv 2503.02845
+TiO2,ETL,50,3.2,4.0,9.0,2e+18,1.8e+19,20,10,9e+16,0,1e+15,0.00e+00,arXiv 2211.02968; PMC11755110
+ZnSe,ETL,50,2.7,4.09,10.0,1.5e+18,1.8e+18,50,20,1e+17,0,1e+15,0.00e+00,"majority of d4ra05079g, arXiv 2503.02845, PMC11615275 (papers disagree)"
+SnS2,ETL,50,2.24,4.24,10.0,2.2e+18,1.8e+19,50,50,1e+17,0,1e+15,0.00e+00,RSC Adv. 2023 d3ra06137j; RSC Adv. 2025 d5ra07289a; arXiv 2503.02845
+CuI,HTL,50,3.1,2.1,6.5,2.8e+19,1e+19,100,43.9,0,1e+18,1e+15,0.00e+00,arXiv 2211.02968; d5ra07289a; d5ra00607d; d5ya00233h
+CuSCN,HTL,50,3.6,1.7,10.0,2.2e+19,1.8e+18,100,25,0,1e+18,1e+15,0.00e+00,arXiv 2211.02968; RSC Adv. 2025 d5ra07289a (Eg 2.96 there)
+CBTS,HTL,100,1.9,3.6,5.4,2.2e+18,1.8e+19,30,10,0,1e+18,1e+15,0.00e+00,arXiv 2211.02968; PMC11755110; d5ra07289a; d5ra00607d

@@ -1,0 +1,4199 @@
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA001_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA001_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA002_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA002_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA003_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA003_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA004_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA004_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA005_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA005_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA006_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA006_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA007_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA007_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA008_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA008_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA009_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA009_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA010_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA010_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA011_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA011_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA012_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA012_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA013_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA013_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA014_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA014_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA015_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA015_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA016_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA016_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA017_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA017_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA018_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA018_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA019_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA019_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA020_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA020_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA021_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA021_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA022_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA022_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA023_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA023_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA024_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA024_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA025_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA025_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA026_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA026_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA027_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA027_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA028_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA028_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA029_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA029_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA030_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA030_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA031_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA031_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA032_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA032_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA033_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA033_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA034_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA034_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA035_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA035_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA036_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA036_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA037_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA037_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA038_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA038_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA039_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA039_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA040_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA040_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA041_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA041_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA042_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA042_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA043_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA043_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA044_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA044_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA045_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA045_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA046_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA046_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA047_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA047_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA048_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA048_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA049_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA049_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA050_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA050_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA051_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA051_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA052_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA052_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA053_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA053_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA054_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA054_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA055_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA055_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA056_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA056_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA057_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA057_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA058_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA058_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA059_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA059_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA060_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA060_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB001_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB001_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB002_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB002_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB003_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB003_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB004_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB004_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB005_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB005_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB006_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB006_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB007_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB007_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB008_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB008_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB009_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB009_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB010_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB010_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB011_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB011_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB012_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB012_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB013_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB013_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB014_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB014_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB015_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB015_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB016_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB016_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB017_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB017_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB018_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB018_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB019_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB019_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB020_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB020_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB021_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB021_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB022_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB022_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB023_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB023_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB024_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB024_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB025_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB025_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB026_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB026_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB027_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB027_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB028_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB028_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB029_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB029_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB030_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB030_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB031_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB031_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB032_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB032_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB033_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB033_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB034_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB034_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB035_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB035_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB036_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB036_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB037_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB037_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB038_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB038_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB039_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB039_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB040_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB040_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB041_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB041_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB042_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB042_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB043_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB043_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB044_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB044_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB045_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB045_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB046_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB046_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB047_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB047_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB048_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB048_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB049_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB049_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB050_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB050_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB051_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB051_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB052_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB052_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB053_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB053_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB054_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB054_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB055_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB055_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB056_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB056_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB057_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB057_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB058_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB058_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB059_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB059_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB060_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB060_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB061_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB061_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB062_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB062_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB063_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB063_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB064_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB064_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB065_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB065_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB066_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB066_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB067_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB067_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB068_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB068_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB069_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB069_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB070_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB070_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB071_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB071_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB072_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB072_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB073_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB073_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB074_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB074_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB075_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB075_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB076_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB076_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB077_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB077_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB078_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB078_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB079_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB079_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB080_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB080_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB081_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB081_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB082_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB082_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB083_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB083_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB084_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB084_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB085_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB085_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB086_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB086_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB087_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB087_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB088_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB088_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB089_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB089_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB090_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB090_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB091_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB091_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB092_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB092_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB093_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB093_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB094_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB094_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB095_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB095_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB096_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB096_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB097_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB097_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB098_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB098_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB099_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB099_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB100_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB100_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB101_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB101_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB102_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB102_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB103_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB103_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB104_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB104_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB105_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB105_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB106_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB106_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB107_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB107_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB108_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB108_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB109_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB109_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB110_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB110_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB111_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB111_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB112_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB112_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB113_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB113_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB114_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB114_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB115_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB115_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB116_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB116_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB117_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB117_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB118_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB118_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB119_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB119_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB120_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB120_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC001_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC001_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC002_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC002_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC003_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC003_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC004_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC004_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC005_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC005_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC006_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC006_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC007_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC007_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC008_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC008_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC009_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC009_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC010_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC010_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC011_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC011_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC012_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC012_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC013_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC013_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC014_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC014_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC015_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC015_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC016_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC016_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC017_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC017_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC018_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC018_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC019_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC019_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC020_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC020_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC021_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC021_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC022_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC022_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC023_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC023_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC024_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC024_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC025_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC025_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC026_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC026_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC027_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC027_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC028_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC028_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC029_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC029_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC030_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC030_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC031_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC031_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC032_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC032_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC033_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC033_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC034_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC034_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC035_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC035_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC036_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC036_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC037_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC037_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC038_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC038_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC039_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC039_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC040_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC040_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC041_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC041_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC042_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC042_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC043_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC043_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC044_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC044_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC045_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC045_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC046_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC046_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC047_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC047_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC048_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC048_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC049_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC049_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC050_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC050_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC051_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC051_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC052_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC052_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC053_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC053_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC054_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC054_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC055_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC055_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC056_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC056_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC057_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC057_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC058_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC058_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC059_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC059_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC060_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC060_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC061_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC061_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC062_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC062_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC063_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC063_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC064_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC064_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC065_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC065_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC066_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC066_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC067_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC067_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC068_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC068_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC069_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC069_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC070_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC070_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC071_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC071_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC072_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC072_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC073_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC073_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC074_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC074_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC075_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC075_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC076_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC076_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC077_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC077_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC078_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC078_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC079_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC079_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC080_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC080_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC081_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC081_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC082_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC082_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC083_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC083_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC084_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC084_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC085_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC085_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC086_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC086_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC087_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC087_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC088_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC088_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC089_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC089_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC090_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC090_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC091_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC091_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC092_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC092_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC093_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC093_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC094_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC094_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC095_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC095_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC096_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC096_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC097_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC097_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC098_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC098_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC099_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC099_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC100_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC100_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC101_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC101_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC102_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC102_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC103_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC103_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC104_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC104_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC105_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC105_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC106_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC106_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC107_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC107_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC108_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC108_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC109_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC109_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC110_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC110_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC111_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC111_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC112_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC112_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC113_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC113_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC114_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC114_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC115_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC115_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC116_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC116_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC117_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC117_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC118_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC118_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC119_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC119_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC120_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC120_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv

@@ -1,0 +1,337 @@
+// SCAPS script: runs all 64 Ca3AsI3/Sr3SbI3 devices and saves each I-V result
+// Put this file in the SCAPS "script" folder and the .def files in the "def" folder.
+// Results are saved in the SCAPS "results" folder as <device>.iv
+clear all
+clear scriptvariables.all
+clear actions
+set errorhandling.appendtofile
+// working point and I-V settings (same as the manual runs)
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+
+// 01_WS2_Ca3AsI3n_Sr3SbI3_CuI
+load definitionfile 01_WS2_Ca3AsI3n_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 01_WS2_Ca3AsI3n_Sr3SbI3_CuI.iv
+
+// 02_WS2_Ca3AsI3p_Sr3SbI3_CuI
+load definitionfile 02_WS2_Ca3AsI3p_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 02_WS2_Ca3AsI3p_Sr3SbI3_CuI.iv
+
+// 03_WS2_Ca3AsI3_CuI
+load definitionfile 03_WS2_Ca3AsI3_CuI.def
+calculate singleshot
+save results.iv 03_WS2_Ca3AsI3_CuI.iv
+
+// 04_WS2_Sr3SbI3_CuI
+load definitionfile 04_WS2_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 04_WS2_Sr3SbI3_CuI.iv
+
+// 05_WS2_Ca3AsI3n_Sr3SbI3_CuSCN
+load definitionfile 05_WS2_Ca3AsI3n_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 05_WS2_Ca3AsI3n_Sr3SbI3_CuSCN.iv
+
+// 06_WS2_Ca3AsI3p_Sr3SbI3_CuSCN
+load definitionfile 06_WS2_Ca3AsI3p_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 06_WS2_Ca3AsI3p_Sr3SbI3_CuSCN.iv
+
+// 07_WS2_Ca3AsI3_CuSCN
+load definitionfile 07_WS2_Ca3AsI3_CuSCN.def
+calculate singleshot
+save results.iv 07_WS2_Ca3AsI3_CuSCN.iv
+
+// 08_WS2_Sr3SbI3_CuSCN
+load definitionfile 08_WS2_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 08_WS2_Sr3SbI3_CuSCN.iv
+
+// 09_WS2_Ca3AsI3n_Sr3SbI3_CBTS
+load definitionfile 09_WS2_Ca3AsI3n_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 09_WS2_Ca3AsI3n_Sr3SbI3_CBTS.iv
+
+// 10_WS2_Ca3AsI3p_Sr3SbI3_CBTS
+load definitionfile 10_WS2_Ca3AsI3p_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 10_WS2_Ca3AsI3p_Sr3SbI3_CBTS.iv
+
+// 11_WS2_Ca3AsI3_CBTS
+load definitionfile 11_WS2_Ca3AsI3_CBTS.def
+calculate singleshot
+save results.iv 11_WS2_Ca3AsI3_CBTS.iv
+
+// 12_WS2_Sr3SbI3_CBTS
+load definitionfile 12_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 12_WS2_Sr3SbI3_CBTS.iv
+
+// 13_WS2_Ca3AsI3n_Sr3SbI3_HTLfree
+load definitionfile 13_WS2_Ca3AsI3n_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 13_WS2_Ca3AsI3n_Sr3SbI3_HTLfree.iv
+
+// 14_WS2_Ca3AsI3p_Sr3SbI3_HTLfree
+load definitionfile 14_WS2_Ca3AsI3p_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 14_WS2_Ca3AsI3p_Sr3SbI3_HTLfree.iv
+
+// 15_WS2_Ca3AsI3_HTLfree
+load definitionfile 15_WS2_Ca3AsI3_HTLfree.def
+calculate singleshot
+save results.iv 15_WS2_Ca3AsI3_HTLfree.iv
+
+// 16_WS2_Sr3SbI3_HTLfree
+load definitionfile 16_WS2_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 16_WS2_Sr3SbI3_HTLfree.iv
+
+// 17_TiO2_Ca3AsI3n_Sr3SbI3_CuI
+load definitionfile 17_TiO2_Ca3AsI3n_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 17_TiO2_Ca3AsI3n_Sr3SbI3_CuI.iv
+
+// 18_TiO2_Ca3AsI3p_Sr3SbI3_CuI
+load definitionfile 18_TiO2_Ca3AsI3p_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 18_TiO2_Ca3AsI3p_Sr3SbI3_CuI.iv
+
+// 19_TiO2_Ca3AsI3_CuI
+load definitionfile 19_TiO2_Ca3AsI3_CuI.def
+calculate singleshot
+save results.iv 19_TiO2_Ca3AsI3_CuI.iv
+
+// 20_TiO2_Sr3SbI3_CuI
+load definitionfile 20_TiO2_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 20_TiO2_Sr3SbI3_CuI.iv
+
+// 21_TiO2_Ca3AsI3n_Sr3SbI3_CuSCN
+load definitionfile 21_TiO2_Ca3AsI3n_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 21_TiO2_Ca3AsI3n_Sr3SbI3_CuSCN.iv
+
+// 22_TiO2_Ca3AsI3p_Sr3SbI3_CuSCN
+load definitionfile 22_TiO2_Ca3AsI3p_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 22_TiO2_Ca3AsI3p_Sr3SbI3_CuSCN.iv
+
+// 23_TiO2_Ca3AsI3_CuSCN
+load definitionfile 23_TiO2_Ca3AsI3_CuSCN.def
+calculate singleshot
+save results.iv 23_TiO2_Ca3AsI3_CuSCN.iv
+
+// 24_TiO2_Sr3SbI3_CuSCN
+load definitionfile 24_TiO2_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 24_TiO2_Sr3SbI3_CuSCN.iv
+
+// 25_TiO2_Ca3AsI3n_Sr3SbI3_CBTS
+load definitionfile 25_TiO2_Ca3AsI3n_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 25_TiO2_Ca3AsI3n_Sr3SbI3_CBTS.iv
+
+// 26_TiO2_Ca3AsI3p_Sr3SbI3_CBTS
+load definitionfile 26_TiO2_Ca3AsI3p_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 26_TiO2_Ca3AsI3p_Sr3SbI3_CBTS.iv
+
+// 27_TiO2_Ca3AsI3_CBTS
+load definitionfile 27_TiO2_Ca3AsI3_CBTS.def
+calculate singleshot
+save results.iv 27_TiO2_Ca3AsI3_CBTS.iv
+
+// 28_TiO2_Sr3SbI3_CBTS
+load definitionfile 28_TiO2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 28_TiO2_Sr3SbI3_CBTS.iv
+
+// 29_TiO2_Ca3AsI3n_Sr3SbI3_HTLfree
+load definitionfile 29_TiO2_Ca3AsI3n_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 29_TiO2_Ca3AsI3n_Sr3SbI3_HTLfree.iv
+
+// 30_TiO2_Ca3AsI3p_Sr3SbI3_HTLfree
+load definitionfile 30_TiO2_Ca3AsI3p_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 30_TiO2_Ca3AsI3p_Sr3SbI3_HTLfree.iv
+
+// 31_TiO2_Ca3AsI3_HTLfree
+load definitionfile 31_TiO2_Ca3AsI3_HTLfree.def
+calculate singleshot
+save results.iv 31_TiO2_Ca3AsI3_HTLfree.iv
+
+// 32_TiO2_Sr3SbI3_HTLfree
+load definitionfile 32_TiO2_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 32_TiO2_Sr3SbI3_HTLfree.iv
+
+// 33_ZnSe_Ca3AsI3n_Sr3SbI3_CuI
+load definitionfile 33_ZnSe_Ca3AsI3n_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 33_ZnSe_Ca3AsI3n_Sr3SbI3_CuI.iv
+
+// 34_ZnSe_Ca3AsI3p_Sr3SbI3_CuI
+load definitionfile 34_ZnSe_Ca3AsI3p_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 34_ZnSe_Ca3AsI3p_Sr3SbI3_CuI.iv
+
+// 35_ZnSe_Ca3AsI3_CuI
+load definitionfile 35_ZnSe_Ca3AsI3_CuI.def
+calculate singleshot
+save results.iv 35_ZnSe_Ca3AsI3_CuI.iv
+
+// 36_ZnSe_Sr3SbI3_CuI
+load definitionfile 36_ZnSe_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 36_ZnSe_Sr3SbI3_CuI.iv
+
+// 37_ZnSe_Ca3AsI3n_Sr3SbI3_CuSCN
+load definitionfile 37_ZnSe_Ca3AsI3n_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 37_ZnSe_Ca3AsI3n_Sr3SbI3_CuSCN.iv
+
+// 38_ZnSe_Ca3AsI3p_Sr3SbI3_CuSCN
+load definitionfile 38_ZnSe_Ca3AsI3p_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 38_ZnSe_Ca3AsI3p_Sr3SbI3_CuSCN.iv
+
+// 39_ZnSe_Ca3AsI3_CuSCN
+load definitionfile 39_ZnSe_Ca3AsI3_CuSCN.def
+calculate singleshot
+save results.iv 39_ZnSe_Ca3AsI3_CuSCN.iv
+
+// 40_ZnSe_Sr3SbI3_CuSCN
+load definitionfile 40_ZnSe_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 40_ZnSe_Sr3SbI3_CuSCN.iv
+
+// 41_ZnSe_Ca3AsI3n_Sr3SbI3_CBTS
+load definitionfile 41_ZnSe_Ca3AsI3n_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 41_ZnSe_Ca3AsI3n_Sr3SbI3_CBTS.iv
+
+// 42_ZnSe_Ca3AsI3p_Sr3SbI3_CBTS
+load definitionfile 42_ZnSe_Ca3AsI3p_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 42_ZnSe_Ca3AsI3p_Sr3SbI3_CBTS.iv
+
+// 43_ZnSe_Ca3AsI3_CBTS
+load definitionfile 43_ZnSe_Ca3AsI3_CBTS.def
+calculate singleshot
+save results.iv 43_ZnSe_Ca3AsI3_CBTS.iv
+
+// 44_ZnSe_Sr3SbI3_CBTS
+load definitionfile 44_ZnSe_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 44_ZnSe_Sr3SbI3_CBTS.iv
+
+// 45_ZnSe_Ca3AsI3n_Sr3SbI3_HTLfree
+load definitionfile 45_ZnSe_Ca3AsI3n_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 45_ZnSe_Ca3AsI3n_Sr3SbI3_HTLfree.iv
+
+// 46_ZnSe_Ca3AsI3p_Sr3SbI3_HTLfree
+load definitionfile 46_ZnSe_Ca3AsI3p_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 46_ZnSe_Ca3AsI3p_Sr3SbI3_HTLfree.iv
+
+// 47_ZnSe_Ca3AsI3_HTLfree
+load definitionfile 47_ZnSe_Ca3AsI3_HTLfree.def
+calculate singleshot
+save results.iv 47_ZnSe_Ca3AsI3_HTLfree.iv
+
+// 48_ZnSe_Sr3SbI3_HTLfree
+load definitionfile 48_ZnSe_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 48_ZnSe_Sr3SbI3_HTLfree.iv
+
+// 49_SnS2_Ca3AsI3n_Sr3SbI3_CuI
+load definitionfile 49_SnS2_Ca3AsI3n_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 49_SnS2_Ca3AsI3n_Sr3SbI3_CuI.iv
+
+// 50_SnS2_Ca3AsI3p_Sr3SbI3_CuI
+load definitionfile 50_SnS2_Ca3AsI3p_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 50_SnS2_Ca3AsI3p_Sr3SbI3_CuI.iv
+
+// 51_SnS2_Ca3AsI3_CuI
+load definitionfile 51_SnS2_Ca3AsI3_CuI.def
+calculate singleshot
+save results.iv 51_SnS2_Ca3AsI3_CuI.iv
+
+// 52_SnS2_Sr3SbI3_CuI
+load definitionfile 52_SnS2_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 52_SnS2_Sr3SbI3_CuI.iv
+
+// 53_SnS2_Ca3AsI3n_Sr3SbI3_CuSCN
+load definitionfile 53_SnS2_Ca3AsI3n_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 53_SnS2_Ca3AsI3n_Sr3SbI3_CuSCN.iv
+
+// 54_SnS2_Ca3AsI3p_Sr3SbI3_CuSCN
+load definitionfile 54_SnS2_Ca3AsI3p_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 54_SnS2_Ca3AsI3p_Sr3SbI3_CuSCN.iv
+
+// 55_SnS2_Ca3AsI3_CuSCN
+load definitionfile 55_SnS2_Ca3AsI3_CuSCN.def
+calculate singleshot
+save results.iv 55_SnS2_Ca3AsI3_CuSCN.iv
+
+// 56_SnS2_Sr3SbI3_CuSCN
+load definitionfile 56_SnS2_Sr3SbI3_CuSCN.def
+calculate singleshot
+save results.iv 56_SnS2_Sr3SbI3_CuSCN.iv
+
+// 57_SnS2_Ca3AsI3n_Sr3SbI3_CBTS
+load definitionfile 57_SnS2_Ca3AsI3n_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 57_SnS2_Ca3AsI3n_Sr3SbI3_CBTS.iv
+
+// 58_SnS2_Ca3AsI3p_Sr3SbI3_CBTS
+load definitionfile 58_SnS2_Ca3AsI3p_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 58_SnS2_Ca3AsI3p_Sr3SbI3_CBTS.iv
+
+// 59_SnS2_Ca3AsI3_CBTS
+load definitionfile 59_SnS2_Ca3AsI3_CBTS.def
+calculate singleshot
+save results.iv 59_SnS2_Ca3AsI3_CBTS.iv
+
+// 60_SnS2_Sr3SbI3_CBTS
+load definitionfile 60_SnS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv 60_SnS2_Sr3SbI3_CBTS.iv
+
+// 61_SnS2_Ca3AsI3n_Sr3SbI3_HTLfree
+load definitionfile 61_SnS2_Ca3AsI3n_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 61_SnS2_Ca3AsI3n_Sr3SbI3_HTLfree.iv
+
+// 62_SnS2_Ca3AsI3p_Sr3SbI3_HTLfree
+load definitionfile 62_SnS2_Ca3AsI3p_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 62_SnS2_Ca3AsI3p_Sr3SbI3_HTLfree.iv
+
+// 63_SnS2_Ca3AsI3_HTLfree
+load definitionfile 63_SnS2_Ca3AsI3_HTLfree.def
+calculate singleshot
+save results.iv 63_SnS2_Ca3AsI3_HTLfree.iv
+
+// 64_SnS2_Sr3SbI3_HTLfree
+load definitionfile 64_SnS2_Sr3SbI3_HTLfree.def
+calculate singleshot
+save results.iv 64_SnS2_Sr3SbI3_HTLfree.iv
+
+// done

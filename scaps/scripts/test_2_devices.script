@@ -1,0 +1,26 @@
+// SCAPS script: runs all 64 Ca3AsI3/Sr3SbI3 devices and saves each I-V result
+// Put this file in the SCAPS "script" folder and the .def files in the "def" folder.
+// Results are saved in the SCAPS "results" folder as <device>.iv
+clear all
+clear scriptvariables.all
+clear actions
+set errorhandling.appendtofile
+// working point and I-V settings (same as the manual runs)
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+
+// 01_WS2_Ca3AsI3n_Sr3SbI3_CuI
+load definitionfile 01_WS2_Ca3AsI3n_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 01_WS2_Ca3AsI3n_Sr3SbI3_CuI.iv
+
+// 02_WS2_Ca3AsI3p_Sr3SbI3_CuI
+load definitionfile 02_WS2_Ca3AsI3p_Sr3SbI3_CuI.def
+calculate singleshot
+save results.iv 02_WS2_Ca3AsI3p_Sr3SbI3_CuI.iv
+

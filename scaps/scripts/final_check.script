@@ -1,0 +1,391 @@
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile W01_A_Nt1e14.def
+calculate singleshot
+save results.iv W01_A_Nt1e14.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile W02_A_Nt1e15.def
+calculate singleshot
+save results.iv W02_A_Nt1e15.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile W03_A_Nt1e16.def
+calculate singleshot
+save results.iv W03_A_Nt1e16.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile W04_B_Nt1e14.def
+calculate singleshot
+save results.iv W04_B_Nt1e14.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile W05_B_Nt1e15.def
+calculate singleshot
+save results.iv W05_B_Nt1e15.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile W06_B_Nt1e16.def
+calculate singleshot
+save results.iv W06_B_Nt1e16.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile W07_C_Nt1e14.def
+calculate singleshot
+save results.iv W07_C_Nt1e14.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile W08_C_Nt1e15.def
+calculate singleshot
+save results.iv W08_C_Nt1e15.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile W09_C_Nt1e16.def
+calculate singleshot
+save results.iv W09_C_Nt1e16.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_TiO2_Nitint1e09.def
+calculate singleshot
+save results.iv T_TiO2_Nitint1e09.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_TiO2_Nitint3e09.def
+calculate singleshot
+save results.iv T_TiO2_Nitint3e09.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_TiO2_Nitint1e10.def
+calculate singleshot
+save results.iv T_TiO2_Nitint1e10.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_TiO2_Nitint3e10.def
+calculate singleshot
+save results.iv T_TiO2_Nitint3e10.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_TiO2_Nitint1e11.def
+calculate singleshot
+save results.iv T_TiO2_Nitint1e11.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_TiO2_Nitint3e11.def
+calculate singleshot
+save results.iv T_TiO2_Nitint3e11.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_TiO2_Nitint1e12.def
+calculate singleshot
+save results.iv T_TiO2_Nitint1e12.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_TiO2_Nitint3e12.def
+calculate singleshot
+save results.iv T_TiO2_Nitint3e12.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_TiO2_Nitint1e13.def
+calculate singleshot
+save results.iv T_TiO2_Nitint1e13.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_ZnSe_Nitint1e09.def
+calculate singleshot
+save results.iv T_ZnSe_Nitint1e09.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_ZnSe_Nitint3e09.def
+calculate singleshot
+save results.iv T_ZnSe_Nitint3e09.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_ZnSe_Nitint1e10.def
+calculate singleshot
+save results.iv T_ZnSe_Nitint1e10.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_ZnSe_Nitint3e10.def
+calculate singleshot
+save results.iv T_ZnSe_Nitint3e10.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_ZnSe_Nitint1e11.def
+calculate singleshot
+save results.iv T_ZnSe_Nitint1e11.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_ZnSe_Nitint3e11.def
+calculate singleshot
+save results.iv T_ZnSe_Nitint3e11.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_ZnSe_Nitint1e12.def
+calculate singleshot
+save results.iv T_ZnSe_Nitint1e12.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_ZnSe_Nitint3e12.def
+calculate singleshot
+save results.iv T_ZnSe_Nitint3e12.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_ZnSe_Nitint1e13.def
+calculate singleshot
+save results.iv T_ZnSe_Nitint1e13.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile T_WS2_single_reference.def
+calculate singleshot
+save results.iv T_WS2_single_reference.iv

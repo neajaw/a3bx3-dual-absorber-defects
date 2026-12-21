@@ -1,0 +1,65 @@
+file,type,ETL,absorber,HTL,stack,front_doping,thickness_nm,Krad_cm3_s,CBO_ETL_absorber_eV,CB_step_front_rear_eV,VB_step_front_rear_eV,VBO_absorber_HTL_eV
+01_WS2_Ca3AsI3n_Sr3SbI3_CuI.def,"dual, n-type Ca3AsI3 (main design)",WS2,Ca3AsI3/Sr3SbI3,CuI,FTO/WS2/Ca3AsI3/Sr3SbI3/CuI/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.06,0.11,0.157,0.11
+02_WS2_Ca3AsI3p_Sr3SbI3_CuI.def,"dual, p-type Ca3AsI3 (literature design)",WS2,Ca3AsI3/Sr3SbI3,CuI,FTO/WS2/Ca3AsI3/Sr3SbI3/CuI/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.06,0.11,0.157,0.11
+03_WS2_Ca3AsI3_CuI.def,single Ca3AsI3,WS2,Ca3AsI3,CuI,FTO/WS2/Ca3AsI3/CuI/Au,NA 1e17 (p-type),1200,3.59e-13,-0.06,,,0.267
+04_WS2_Sr3SbI3_CuI.def,single Sr3SbI3,WS2,Sr3SbI3,CuI,FTO/WS2/Sr3SbI3/CuI/Au,NA 1e17 (p-type),1200,1.16e-13,0.05,,,0.11
+05_WS2_Ca3AsI3n_Sr3SbI3_CuSCN.def,"dual, n-type Ca3AsI3 (main design)",WS2,Ca3AsI3/Sr3SbI3,CuSCN,FTO/WS2/Ca3AsI3/Sr3SbI3/CuSCN/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.06,0.11,0.157,0.01
+06_WS2_Ca3AsI3p_Sr3SbI3_CuSCN.def,"dual, p-type Ca3AsI3 (literature design)",WS2,Ca3AsI3/Sr3SbI3,CuSCN,FTO/WS2/Ca3AsI3/Sr3SbI3/CuSCN/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.06,0.11,0.157,0.01
+07_WS2_Ca3AsI3_CuSCN.def,single Ca3AsI3,WS2,Ca3AsI3,CuSCN,FTO/WS2/Ca3AsI3/CuSCN/Au,NA 1e17 (p-type),1200,3.59e-13,-0.06,,,0.167
+08_WS2_Sr3SbI3_CuSCN.def,single Sr3SbI3,WS2,Sr3SbI3,CuSCN,FTO/WS2/Sr3SbI3/CuSCN/Au,NA 1e17 (p-type),1200,1.16e-13,0.05,,,0.01
+09_WS2_Ca3AsI3n_Sr3SbI3_CBTS.def,"dual, n-type Ca3AsI3 (main design)",WS2,Ca3AsI3/Sr3SbI3,CBTS,FTO/WS2/Ca3AsI3/Sr3SbI3/CBTS/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.06,0.11,0.157,-0.19
+10_WS2_Ca3AsI3p_Sr3SbI3_CBTS.def,"dual, p-type Ca3AsI3 (literature design)",WS2,Ca3AsI3/Sr3SbI3,CBTS,FTO/WS2/Ca3AsI3/Sr3SbI3/CBTS/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.06,0.11,0.157,-0.19
+11_WS2_Ca3AsI3_CBTS.def,single Ca3AsI3,WS2,Ca3AsI3,CBTS,FTO/WS2/Ca3AsI3/CBTS/Au,NA 1e17 (p-type),1200,3.59e-13,-0.06,,,-0.033
+12_WS2_Sr3SbI3_CBTS.def,single Sr3SbI3,WS2,Sr3SbI3,CBTS,FTO/WS2/Sr3SbI3/CBTS/Au,NA 1e17 (p-type),1200,1.16e-13,0.05,,,-0.19
+13_WS2_Ca3AsI3n_Sr3SbI3_HTLfree.def,"dual, n-type Ca3AsI3 (main design)",WS2,Ca3AsI3/Sr3SbI3,HTLfree,FTO/WS2/Ca3AsI3/Sr3SbI3/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.06,0.11,0.157,
+14_WS2_Ca3AsI3p_Sr3SbI3_HTLfree.def,"dual, p-type Ca3AsI3 (literature design)",WS2,Ca3AsI3/Sr3SbI3,HTLfree,FTO/WS2/Ca3AsI3/Sr3SbI3/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.06,0.11,0.157,
+15_WS2_Ca3AsI3_HTLfree.def,single Ca3AsI3,WS2,Ca3AsI3,HTLfree,FTO/WS2/Ca3AsI3/Au,NA 1e17 (p-type),1200,3.59e-13,-0.06,,,
+16_WS2_Sr3SbI3_HTLfree.def,single Sr3SbI3,WS2,Sr3SbI3,HTLfree,FTO/WS2/Sr3SbI3/Au,NA 1e17 (p-type),1200,1.16e-13,0.05,,,
+17_TiO2_Ca3AsI3n_Sr3SbI3_CuI.def,"dual, n-type Ca3AsI3 (main design)",TiO2,Ca3AsI3/Sr3SbI3,CuI,FTO/TiO2/Ca3AsI3/Sr3SbI3/CuI/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.11,0.11,0.157,0.11
+18_TiO2_Ca3AsI3p_Sr3SbI3_CuI.def,"dual, p-type Ca3AsI3 (literature design)",TiO2,Ca3AsI3/Sr3SbI3,CuI,FTO/TiO2/Ca3AsI3/Sr3SbI3/CuI/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.11,0.11,0.157,0.11
+19_TiO2_Ca3AsI3_CuI.def,single Ca3AsI3,TiO2,Ca3AsI3,CuI,FTO/TiO2/Ca3AsI3/CuI/Au,NA 1e17 (p-type),1200,3.59e-13,-0.11,,,0.267
+20_TiO2_Sr3SbI3_CuI.def,single Sr3SbI3,TiO2,Sr3SbI3,CuI,FTO/TiO2/Sr3SbI3/CuI/Au,NA 1e17 (p-type),1200,1.16e-13,0.0,,,0.11
+21_TiO2_Ca3AsI3n_Sr3SbI3_CuSCN.def,"dual, n-type Ca3AsI3 (main design)",TiO2,Ca3AsI3/Sr3SbI3,CuSCN,FTO/TiO2/Ca3AsI3/Sr3SbI3/CuSCN/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.11,0.11,0.157,0.01
+22_TiO2_Ca3AsI3p_Sr3SbI3_CuSCN.def,"dual, p-type Ca3AsI3 (literature design)",TiO2,Ca3AsI3/Sr3SbI3,CuSCN,FTO/TiO2/Ca3AsI3/Sr3SbI3/CuSCN/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.11,0.11,0.157,0.01
+23_TiO2_Ca3AsI3_CuSCN.def,single Ca3AsI3,TiO2,Ca3AsI3,CuSCN,FTO/TiO2/Ca3AsI3/CuSCN/Au,NA 1e17 (p-type),1200,3.59e-13,-0.11,,,0.167
+24_TiO2_Sr3SbI3_CuSCN.def,single Sr3SbI3,TiO2,Sr3SbI3,CuSCN,FTO/TiO2/Sr3SbI3/CuSCN/Au,NA 1e17 (p-type),1200,1.16e-13,0.0,,,0.01
+25_TiO2_Ca3AsI3n_Sr3SbI3_CBTS.def,"dual, n-type Ca3AsI3 (main design)",TiO2,Ca3AsI3/Sr3SbI3,CBTS,FTO/TiO2/Ca3AsI3/Sr3SbI3/CBTS/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.11,0.11,0.157,-0.19
+26_TiO2_Ca3AsI3p_Sr3SbI3_CBTS.def,"dual, p-type Ca3AsI3 (literature design)",TiO2,Ca3AsI3/Sr3SbI3,CBTS,FTO/TiO2/Ca3AsI3/Sr3SbI3/CBTS/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.11,0.11,0.157,-0.19
+27_TiO2_Ca3AsI3_CBTS.def,single Ca3AsI3,TiO2,Ca3AsI3,CBTS,FTO/TiO2/Ca3AsI3/CBTS/Au,NA 1e17 (p-type),1200,3.59e-13,-0.11,,,-0.033
+28_TiO2_Sr3SbI3_CBTS.def,single Sr3SbI3,TiO2,Sr3SbI3,CBTS,FTO/TiO2/Sr3SbI3/CBTS/Au,NA 1e17 (p-type),1200,1.16e-13,0.0,,,-0.19
+29_TiO2_Ca3AsI3n_Sr3SbI3_HTLfree.def,"dual, n-type Ca3AsI3 (main design)",TiO2,Ca3AsI3/Sr3SbI3,HTLfree,FTO/TiO2/Ca3AsI3/Sr3SbI3/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.11,0.11,0.157,
+30_TiO2_Ca3AsI3p_Sr3SbI3_HTLfree.def,"dual, p-type Ca3AsI3 (literature design)",TiO2,Ca3AsI3/Sr3SbI3,HTLfree,FTO/TiO2/Ca3AsI3/Sr3SbI3/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.11,0.11,0.157,
+31_TiO2_Ca3AsI3_HTLfree.def,single Ca3AsI3,TiO2,Ca3AsI3,HTLfree,FTO/TiO2/Ca3AsI3/Au,NA 1e17 (p-type),1200,3.59e-13,-0.11,,,
+32_TiO2_Sr3SbI3_HTLfree.def,single Sr3SbI3,TiO2,Sr3SbI3,HTLfree,FTO/TiO2/Sr3SbI3/Au,NA 1e17 (p-type),1200,1.16e-13,0.0,,,
+33_ZnSe_Ca3AsI3n_Sr3SbI3_CuI.def,"dual, n-type Ca3AsI3 (main design)",ZnSe,Ca3AsI3/Sr3SbI3,CuI,FTO/ZnSe/Ca3AsI3/Sr3SbI3/CuI/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.2,0.11,0.157,0.11
+34_ZnSe_Ca3AsI3p_Sr3SbI3_CuI.def,"dual, p-type Ca3AsI3 (literature design)",ZnSe,Ca3AsI3/Sr3SbI3,CuI,FTO/ZnSe/Ca3AsI3/Sr3SbI3/CuI/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.2,0.11,0.157,0.11
+35_ZnSe_Ca3AsI3_CuI.def,single Ca3AsI3,ZnSe,Ca3AsI3,CuI,FTO/ZnSe/Ca3AsI3/CuI/Au,NA 1e17 (p-type),1200,3.59e-13,-0.2,,,0.267
+36_ZnSe_Sr3SbI3_CuI.def,single Sr3SbI3,ZnSe,Sr3SbI3,CuI,FTO/ZnSe/Sr3SbI3/CuI/Au,NA 1e17 (p-type),1200,1.16e-13,-0.09,,,0.11
+37_ZnSe_Ca3AsI3n_Sr3SbI3_CuSCN.def,"dual, n-type Ca3AsI3 (main design)",ZnSe,Ca3AsI3/Sr3SbI3,CuSCN,FTO/ZnSe/Ca3AsI3/Sr3SbI3/CuSCN/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.2,0.11,0.157,0.01
+38_ZnSe_Ca3AsI3p_Sr3SbI3_CuSCN.def,"dual, p-type Ca3AsI3 (literature design)",ZnSe,Ca3AsI3/Sr3SbI3,CuSCN,FTO/ZnSe/Ca3AsI3/Sr3SbI3/CuSCN/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.2,0.11,0.157,0.01
+39_ZnSe_Ca3AsI3_CuSCN.def,single Ca3AsI3,ZnSe,Ca3AsI3,CuSCN,FTO/ZnSe/Ca3AsI3/CuSCN/Au,NA 1e17 (p-type),1200,3.59e-13,-0.2,,,0.167
+40_ZnSe_Sr3SbI3_CuSCN.def,single Sr3SbI3,ZnSe,Sr3SbI3,CuSCN,FTO/ZnSe/Sr3SbI3/CuSCN/Au,NA 1e17 (p-type),1200,1.16e-13,-0.09,,,0.01
+41_ZnSe_Ca3AsI3n_Sr3SbI3_CBTS.def,"dual, n-type Ca3AsI3 (main design)",ZnSe,Ca3AsI3/Sr3SbI3,CBTS,FTO/ZnSe/Ca3AsI3/Sr3SbI3/CBTS/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.2,0.11,0.157,-0.19
+42_ZnSe_Ca3AsI3p_Sr3SbI3_CBTS.def,"dual, p-type Ca3AsI3 (literature design)",ZnSe,Ca3AsI3/Sr3SbI3,CBTS,FTO/ZnSe/Ca3AsI3/Sr3SbI3/CBTS/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.2,0.11,0.157,-0.19
+43_ZnSe_Ca3AsI3_CBTS.def,single Ca3AsI3,ZnSe,Ca3AsI3,CBTS,FTO/ZnSe/Ca3AsI3/CBTS/Au,NA 1e17 (p-type),1200,3.59e-13,-0.2,,,-0.033
+44_ZnSe_Sr3SbI3_CBTS.def,single Sr3SbI3,ZnSe,Sr3SbI3,CBTS,FTO/ZnSe/Sr3SbI3/CBTS/Au,NA 1e17 (p-type),1200,1.16e-13,-0.09,,,-0.19
+45_ZnSe_Ca3AsI3n_Sr3SbI3_HTLfree.def,"dual, n-type Ca3AsI3 (main design)",ZnSe,Ca3AsI3/Sr3SbI3,HTLfree,FTO/ZnSe/Ca3AsI3/Sr3SbI3/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.2,0.11,0.157,
+46_ZnSe_Ca3AsI3p_Sr3SbI3_HTLfree.def,"dual, p-type Ca3AsI3 (literature design)",ZnSe,Ca3AsI3/Sr3SbI3,HTLfree,FTO/ZnSe/Ca3AsI3/Sr3SbI3/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.2,0.11,0.157,
+47_ZnSe_Ca3AsI3_HTLfree.def,single Ca3AsI3,ZnSe,Ca3AsI3,HTLfree,FTO/ZnSe/Ca3AsI3/Au,NA 1e17 (p-type),1200,3.59e-13,-0.2,,,
+48_ZnSe_Sr3SbI3_HTLfree.def,single Sr3SbI3,ZnSe,Sr3SbI3,HTLfree,FTO/ZnSe/Sr3SbI3/Au,NA 1e17 (p-type),1200,1.16e-13,-0.09,,,
+49_SnS2_Ca3AsI3n_Sr3SbI3_CuI.def,"dual, n-type Ca3AsI3 (main design)",SnS2,Ca3AsI3/Sr3SbI3,CuI,FTO/SnS2/Ca3AsI3/Sr3SbI3/CuI/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.35,0.11,0.157,0.11
+50_SnS2_Ca3AsI3p_Sr3SbI3_CuI.def,"dual, p-type Ca3AsI3 (literature design)",SnS2,Ca3AsI3/Sr3SbI3,CuI,FTO/SnS2/Ca3AsI3/Sr3SbI3/CuI/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.35,0.11,0.157,0.11
+51_SnS2_Ca3AsI3_CuI.def,single Ca3AsI3,SnS2,Ca3AsI3,CuI,FTO/SnS2/Ca3AsI3/CuI/Au,NA 1e17 (p-type),1200,3.59e-13,-0.35,,,0.267
+52_SnS2_Sr3SbI3_CuI.def,single Sr3SbI3,SnS2,Sr3SbI3,CuI,FTO/SnS2/Sr3SbI3/CuI/Au,NA 1e17 (p-type),1200,1.16e-13,-0.24,,,0.11
+53_SnS2_Ca3AsI3n_Sr3SbI3_CuSCN.def,"dual, n-type Ca3AsI3 (main design)",SnS2,Ca3AsI3/Sr3SbI3,CuSCN,FTO/SnS2/Ca3AsI3/Sr3SbI3/CuSCN/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.35,0.11,0.157,0.01
+54_SnS2_Ca3AsI3p_Sr3SbI3_CuSCN.def,"dual, p-type Ca3AsI3 (literature design)",SnS2,Ca3AsI3/Sr3SbI3,CuSCN,FTO/SnS2/Ca3AsI3/Sr3SbI3/CuSCN/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.35,0.11,0.157,0.01
+55_SnS2_Ca3AsI3_CuSCN.def,single Ca3AsI3,SnS2,Ca3AsI3,CuSCN,FTO/SnS2/Ca3AsI3/CuSCN/Au,NA 1e17 (p-type),1200,3.59e-13,-0.35,,,0.167
+56_SnS2_Sr3SbI3_CuSCN.def,single Sr3SbI3,SnS2,Sr3SbI3,CuSCN,FTO/SnS2/Sr3SbI3/CuSCN/Au,NA 1e17 (p-type),1200,1.16e-13,-0.24,,,0.01
+57_SnS2_Ca3AsI3n_Sr3SbI3_CBTS.def,"dual, n-type Ca3AsI3 (main design)",SnS2,Ca3AsI3/Sr3SbI3,CBTS,FTO/SnS2/Ca3AsI3/Sr3SbI3/CBTS/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.35,0.11,0.157,-0.19
+58_SnS2_Ca3AsI3p_Sr3SbI3_CBTS.def,"dual, p-type Ca3AsI3 (literature design)",SnS2,Ca3AsI3/Sr3SbI3,CBTS,FTO/SnS2/Ca3AsI3/Sr3SbI3/CBTS/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.35,0.11,0.157,-0.19
+59_SnS2_Ca3AsI3_CBTS.def,single Ca3AsI3,SnS2,Ca3AsI3,CBTS,FTO/SnS2/Ca3AsI3/CBTS/Au,NA 1e17 (p-type),1200,3.59e-13,-0.35,,,-0.033
+60_SnS2_Sr3SbI3_CBTS.def,single Sr3SbI3,SnS2,Sr3SbI3,CBTS,FTO/SnS2/Sr3SbI3/CBTS/Au,NA 1e17 (p-type),1200,1.16e-13,-0.24,,,-0.19
+61_SnS2_Ca3AsI3n_Sr3SbI3_HTLfree.def,"dual, n-type Ca3AsI3 (main design)",SnS2,Ca3AsI3/Sr3SbI3,HTLfree,FTO/SnS2/Ca3AsI3/Sr3SbI3/Au,ND 1e16 (n-type),400/800,6.96e-13/1.57e-13,-0.35,0.11,0.157,
+62_SnS2_Ca3AsI3p_Sr3SbI3_HTLfree.def,"dual, p-type Ca3AsI3 (literature design)",SnS2,Ca3AsI3/Sr3SbI3,HTLfree,FTO/SnS2/Ca3AsI3/Sr3SbI3/Au,NA 1e17 (p-type),400/800,6.96e-13/1.57e-13,-0.35,0.11,0.157,
+63_SnS2_Ca3AsI3_HTLfree.def,single Ca3AsI3,SnS2,Ca3AsI3,HTLfree,FTO/SnS2/Ca3AsI3/Au,NA 1e17 (p-type),1200,3.59e-13,-0.35,,,
+64_SnS2_Sr3SbI3_HTLfree.def,single Sr3SbI3,SnS2,Sr3SbI3,HTLfree,FTO/SnS2/Sr3SbI3/Au,NA 1e17 (p-type),1200,1.16e-13,-0.24,,,

@@ -1,0 +1,41 @@
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FA001_WS2_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FA001_WS2_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FB001_TiO2_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FB001_TiO2_Ca3AsI3_Sr3SbI3_CBTS.iv
+
+clear all
+clear actions
+set errorhandling.appendtofile
+action light
+action iv.doiv
+action iv.startv 0
+action iv.stopv 1.6
+action iv.increment 0.01
+action iv.stopaftervoc
+action spectrumfile AM1_5G 1 sun.spe
+load definitionfile FC001_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.def
+calculate singleshot
+save results.iv FC001_ZnSe_Ca3AsI3_Sr3SbI3_CBTS.iv
