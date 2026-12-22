@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite it as below."
+title: "Band alignment decides whether interface defects limit Ca3AsI3/Sr3SbI3 dual-absorber solar cells"
+authors:
+  - family-names: Rakhine
+    given-names: Nea Jaw
+version: 1.0.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/neajaw/a3bx3-dual-absorber-defects"
+keywords:
+  - SCAPS-1D
+  - perovskite solar cells
+  - A3BX3
+  - interface defects
+  - band alignment
+  - machine learning
